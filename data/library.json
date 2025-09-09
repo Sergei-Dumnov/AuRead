@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ec4abb7e68e9",
+    "title": "Лошади с крыльями",
+    "author": "Виктория Токарева",
+    "year": 2022,
+    "format": "EPUB",
+    "size_bytes": 1533149,
+    "upload_time": "2025-09-09T00:15:50",
+    "file_path": "data/books/ec4abb7e68e9.epub",
+    "cover_path": "data/covers/ec4abb7e68e9.png",
+    "total_units": 18,
+    "progress": 3,
+    "bookmarks": [
+      2
+    ],
+    "last_opened": "2025-09-09T22:14:26"
+  },
+  {
+    "id": "5bc67f248537",
+    "title": "Short Fiction",
+    "author": "Ivan Bunin",
+    "year": "2019",
+    "format": "EPUB",
+    "size_bytes": 740123,
+    "upload_time": "2025-09-09T20:08:47",
+    "file_path": "C:\\Users\\dumno\\Documents\\Projects\\strlit_reader\\data\\books\\5bc67f248537.epub",
+    "cover_path": "C:\\Users\\dumno\\Documents\\Projects\\strlit_reader\\data\\covers\\5bc67f248537.png",
+    "total_units": 26,
+    "progress": 4,
+    "bookmarks": [],
+    "last_opened": "2025-09-09T21:50:17",
+    "annotations": []
+  }
+]

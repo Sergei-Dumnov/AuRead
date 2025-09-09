@@ -1,0 +1,10 @@
+streamlit>=1.36
+pillow
+pymupdf
+ebooklib
+beautifulsoup4
+pandas
+pyttsx3
+wikipedia
+nltk
+requests
